@@ -1,0 +1,2 @@
+# Guardian-Eye-An-Automated-Driver-Fatigue-and-Sleepiness-Detection-System
+Project made by Group No. 11 of CSAIF (FY) - VIT Pune. Problem addressed - Road accidents caused by driver drowsiness and fatigue are a major global safety concern. Long driving hours, lack of sleep, night shifts, and monotonous roads reduce alertness and reaction time - leading to collisions, lane departures, and fatal accidents.
